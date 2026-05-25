@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"%APPDATA%\\\\Claude\" 2>nul || echo \"Claude config directory not found\")",
+      "Bash(find ~ -name \"claude_desktop_config.json\" 2>/dev/null | head -5)",
+      "Read(//c/Users/Admin/**)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\TraningProject\\Week5\\mcp-realtime-stock"
+    ]
+  }
+}
